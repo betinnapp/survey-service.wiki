@@ -1,6 +1,3 @@
-# Survey Service
-
-## API
 
 ### GET /survey/{id}
 
